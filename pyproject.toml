@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-preflight"
+version = "0.1.0"
+description = "Check logins, quota, disk, git, network, budget, and blast radius before an AI agent starts a long task."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "moorvem" }]
+keywords = ["ai-agents", "preflight", "cli", "automation", "devtools"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+agent-preflight = "agent_preflight.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/moorvem/agent-preflight"
+Issues = "https://github.com/moorvem/agent-preflight/issues"
+
+[tool.setuptools]
+packages = ["agent_preflight"]
