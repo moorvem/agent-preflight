@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#14213d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4cc9f0"/>
+      <stop offset="1" stop-color="#80ffdb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1040" cy="60" r="130" fill="#4cc9f0" opacity="0.12"/>
+  <circle cx="1120" cy="260" r="90" fill="#80ffdb" opacity="0.10"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+    <text x="64" y="92" font-size="26" fill="#80ffdb">✈  AGENT PREFLIGHT</text>
+    <text x="64" y="158" font-size="54" font-weight="700" fill="#ffffff">Check the runway</text>
+    <text x="64" y="218" font-size="54" font-weight="700" fill="url(#accent)">before takeoff.</text>
+    <text x="64" y="272" font-size="22" fill="#b8c4dd">GO / NO-GO checks for long AI agent tasks.</text>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="20">
+    <rect x="820" y="118" width="300" height="128" rx="14" fill="#0f172a" stroke="#2b3a5f"/>
+    <text x="846" y="156" fill="#80ffdb">✓ disk      128 GB free</text>
+    <text x="846" y="192" fill="#80ffdb">✓ env       token set</text>
+    <text x="846" y="228" fill="#ffd166">! publishes confirm first</text>
+  </g>
+</svg>
